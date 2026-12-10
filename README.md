@@ -9,6 +9,16 @@ Today mushrooms are counted by people walking through the forest, which is slow 
 
 The mushroom is small and brown and looks like the dead leaves around it, which makes it hard to spot even for a person. We took and labelled our own forest photos, trained two models to find it, and ran them on photos, on video and on a small drone's live camera as a first step.
 
+## My contribution — Zoi Theofilakou
+
+Craterellus is a team deep learning project. I owned the image annotation and label validation work.
+
+- Annotated and verified 399 forest images in CVAT, drawing 1,533 bounding boxes for YOLO and producing image-level labels for CNN classification.
+- Wrote the [annotation guidelines and handoff documentation](docs/labelling.md).
+- Built a [Python label validator](src/labels/check_labels.py) that flags malformed annotations, out-of-bounds boxes, and exact duplicates.
+
+[Original team repository](https://github.com/Sairanyx/craterellus)
+
 ![A test photo with its real labels, the CNN heatmap and the YOLO boxes](docs/images/hero.jpg)
 <p align="center"><i>A test photo the models never saw: the real mushrooms, where the CNN looks and the boxes YOLO draws</i></p>
 
